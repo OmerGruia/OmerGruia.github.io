@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Twigly — Help</title>
+  <style>
+    :root {
+      --bg: #F6EAD2;
+      --surface: #FFFAF0;
+      --ink: #2C3828;
+      --muted: #535F4E;
+      --border: rgba(49, 62, 42, 0.12);
+      --accent: #457A42;
+      --shadow: 0 2px 6px rgba(91, 74, 42, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1D2935;
+        --surface: #2E3A48;
+        --ink: #F4ECDA;
+        --muted: #C3C8C6;
+        --border: rgba(244, 236, 218, 0.14);
+        --accent: #8CC486;
+        --shadow: 0 2px 8px rgba(4, 10, 22, 0.28);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 20px;
+      padding: 4px 2px 0;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-family: Georgia, "New York", "Times New Roman", serif;
+      font-size: 2rem;
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-family: Georgia, "New York", "Times New Roman", serif;
+      font-size: 1.22rem;
+      line-height: 1.3;
+      font-weight: 700;
+    }
+
+    h3 {
+      margin: 16px 0 4px;
+      font-size: 1.02rem;
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    h3:first-of-type {
+      margin-top: 4px;
+    }
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    p:last-child,
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 6px 0 10px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .note {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 20px;
+      padding: 0 2px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Twigly Help</h1>
+      <p class="meta">A calm word puzzle game for iPhone and iPad</p>
+    </header>
+
+    <section class="card">
+      <h2>How to play</h2>
+      <ul>
+        <li><strong>Join cards:</strong> Drag one word card onto another that belongs with it (or turn on <em>Tap to join</em> in Settings). A finished group turns into a new card, and you join that one too.</li>
+        <li><strong>Tries:</strong> From level 4 on, the number next to the leaf shows your tries. Three right joins in a row give +1. Wrong joins, <em>New cards</em>, and <em>Hold</em> cost 1. Almost-right matches (<em>&ldquo;Close!&rdquo;</em>) and moving to an empty spot are free.</li>
+        <li><strong>Stars:</strong> Finish with no wrong joins for 3 stars, 1 or 2 wrong joins for 2 stars, or more for 1 star. Hints, New cards, and Hold never cost a star.</li>
+        <li><strong>Vines and ice:</strong> A tied-up or frozen card can't move yet — the number shows how many right joins set it free.</li>
+        <li><strong>Meanings &amp; Undo:</strong> Press and hold any word to see what it means. Tap a finished group to see the words inside it. <em>Undo</em> takes back your last move (wrong joins still count).</li>
+      </ul>
+      <p class="note">There are 120 journey levels across the seasons plus a new daily puzzle every day.</p>
+    </section>
+
+    <section class="card">
+      <h2>Common questions</h2>
+
+      <h3>How do hints work?</h3>
+      <p>You start with <strong>5 hints</strong>. After that, you get:</p>
+      <ul>
+        <li><strong>1 free hint</strong> each new day you open the game.</li>
+        <li><strong>1 hint</strong> for every <strong>15 new stars</strong> you earn on the journey.</li>
+        <li>Optionally, if you reach 0 hints, you can choose to watch a short ad for <strong>5 hints</strong>.</li>
+      </ul>
+
+      <h3>Why are there ads, and why does it sometimes say &ldquo;No ad right now&rdquo;?</h3>
+      <p>Twigly has no pop-up or banner ads. Ads only appear if you run out of hints and tap <em>&ldquo;Watch an ad for 5 hints&rdquo;</em>. They are capped at a G rating and set to non-personalised.</p>
+      <p>If you see <em>&ldquo;No ad right now, try again later&rdquo;</em>, your device may be offline, the ad may still be loading, or no ad may be available at that moment. You always keep getting 1 free hint every day even without ads.</p>
+      <p>If you are in Europe, the UK, or Switzerland and want to change your ad consent answer, open <em>Menu &rarr; Settings &rarr; Ad privacy</em> (shown wherever the law requires it).</p>
+
+      <h3>How do I turn the daily reminder on, change its time, or turn it off?</h3>
+      <p>After your third daily puzzle, Twigly may ask once whether you'd like a gentle daily reminder. You can change it anytime under <em>Menu &rarr; Settings &rarr; Daily reminder</em> and adjust the time in 30-minute steps using <strong>&minus;</strong> and <strong>+</strong>.</p>
+      <p>Reminders are scheduled locally on your device for the next 14 days and skip today if you already solved today's puzzle or if the chosen time has passed. If you previously declined notification permission, open your iPhone or iPad <em>Settings &rarr; Notifications &rarr; Twigly</em> to allow it again.</p>
+
+      <h3>How do I add the Home Screen widget?</h3>
+      <p>Touch and hold an empty spot on your Home Screen, tap <strong>+</strong> (or <em>Edit &rarr; Add Widget</em>), search for <strong>Twigly</strong>, and add the small widget. It shows your bird, the season, and whether today's puzzle is waiting or done. Tap it to jump straight into today's puzzle.</p>
+
+      <h3>How do I move my progress to a new phone?</h3>
+      <p>In this first version (1.0), progress is saved locally on your device — automatic iCloud sync is not turned on yet. When moving to a new iPhone or iPad, use Apple's <strong>Quick Start</strong> transfer or restore from your encrypted iPhone/iPad backup so Twigly's saved files come across with the app.</p>
+      <p class="note">Deleting the app removes your local progress and settings from that device.</p>
+
+      <h3>Can I change sound, text size, or controls?</h3>
+      <p>Yes — open <em>Menu &rarr; Settings</em> to toggle <strong>Music</strong>, <strong>Sound effects</strong>, <strong>Vibration</strong>, <strong>Larger text</strong>, <strong>Tap to join</strong> (if you prefer tapping instead of dragging), and <strong>Less motion</strong>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Contact &amp; privacy</h2>
+      <p>Found a bug, a confusing word group, or have a question? Send a short email and include your iPhone/iPad model and iOS version if you can.</p>
+      <p>
+        <strong>Developer:</strong> Omer Gruia<br>
+        <strong>Email:</strong> <a href="mailto:theinformationaction@gmail.com">theinformationaction@gmail.com</a><br>
+        <strong>Privacy policy:</strong> <a href="https://omergruia.github.io/privacy.html">https://omergruia.github.io/privacy.html</a>
+      </p>
+    </section>
+
+    <footer>
+      <p><a href="index.html">Twigly</a> &middot; <a href="privacy.html">Privacy</a></p>
+    </footer>
+  </main>
+</body>
+</html>
